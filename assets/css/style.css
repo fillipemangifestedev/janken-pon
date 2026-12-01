@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* color */
+    --text-color: #E6EDF3;
+    --text-color-muted: #9AA8B6;
+
+    /* score color */
+    --score-player: #7FB0E6;
+    --score-machine: #E0635F;
+
+    /* card */
+    --card-bg: rgb(14 17 23 / 0.78);
+    --card-border: rgb(185 199 212 / 0.18);
+
+    /* buttons */
+    --btn-bg: #1F2A44;
+    --btn-bg-hover: #2C3B61;
+    --btn-border: #B9C7D4;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 100vh;
+
+    background: url("../img/Hands_playing_rock_paper_scissors_dca83e59_2K.jpg");
+    background-size: cover;
+}
+
+.game {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+
+    color: var(--text-color);
+
+    background: var(--card-bg);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 20px 60px rgb(0 0 0/ 0.6);
+}
+
+.game-button {
+    display: flex;
+
+    gap: 40px;
+    margin: 90px 0;
+}
+
+.game-button button {
+    font-size: 50px;
+
+    padding: 10px;
+
+    border: 1px solid var(--btn-border);
+    border-radius: 10px;
+
+    background-color: var(--btn-bg);
+    box-shadow: 0 4px 14px rgb(0 0 0 / 0.5);
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.game-button button:hover {
+    background-color: var(--btn-bg-hover);
+    transform: translateY(-2px);
+}
+
+p {
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+    color: var(--text-color-muted);
+}
+
+.game-score span {
+    color: var(--score-player);
+}
+
+.game-score-machine span {
+    color: var(--score-machine);
+}
